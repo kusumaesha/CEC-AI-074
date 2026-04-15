@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teacher Data</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f2f6fb;
+      color: #1c2f4a;
+    }
+    header {
+      background: #24466a;
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.6rem;
+    }
+    header p {
+      margin: 8px 0 0;
+      font-size: 1.05rem;
+      opacity: 0.86;
+    }
+    .content {
+      max-width: 1120px;
+      margin: 28px auto;
+      padding: 0 20px 40px;
+    }
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .toolbar a {
+      background: #fff;
+      border: 1px solid #d8e2ef;
+      padding: 12px 18px;
+      border-radius: 12px;
+      color: #24466a;
+      text-decoration: none;
+      box-shadow: 0 14px 30px rgba(36, 70, 106, 0.08);
+      transition: transform 0.2s ease, background 0.2s ease;
+    }
+    .toolbar a:hover {
+      transform: translateY(-2px);
+      background: #eef4fc;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #ffffff;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(36, 70, 106, 0.08);
+    }
+    th, td {
+      padding: 16px 18px;
+      border-bottom: 1px solid #ebf1f7;
+      text-align: left;
+    }
+    th {
+      background: #f6f9ff;
+      color: #24466a;
+      font-weight: 700;
+    }
+    tr:hover {
+      background: #f7fbff;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .badge.primary { background: #dbe9ff; color: #16407b; }
+    .badge.success { background: #e6f7e8; color: #1f6f3e; }
+    .badge.info { background: #e7f0ff; color: #1d467d; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Teacher Data</h1>
+    <p>Sample teacher records showing contact details, subjects, and identifiers.</p>
+  </header>
+
+  <section class="content">
+    <div class="toolbar">
+      <a href="data_dashboard.html">← Back to Dashboard</a>
+      <a href="teacher_registration.html">Register New Teacher</a>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Name</th>
+          <th>DOB</th>
+          <th>Email</th>
+          <th>Phone</th>
+          <th>Subject</th>
+          <th>Teacher ID</th>
+          <th>Address</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>1</td>
+          <td>Priya Sharma</td>
+          <td>1983-06-05</td>
+          <td>priya.sharma@schoolmail.com</td>
+          <td>9123456701</td>
+          <td>Mathematics</td>
+          <td>TEA1024</td>
+          <td>12 River View Road, Delhi</td>
+          <td><span class="badge success">Active</span></td>
+        </tr>
+        <tr>
+          <td>2</td>
+          <td>David Miller</td>
+          <td>1978-11-16</td>
+          <td>david.miller@schoolmail.com</td>
+          <td>9876501234</td>
+          <td>Science</td>
+          <td>TEA2047</td>
+          <td>45 Maple Street, Mumbai</td>
+          <td><span class="badge primary">On Leave</span></td>
+        </tr>
+        <tr>
+          <td>3</td>
+          <td>Sneha Patel</td>
+          <td>1989-02-22</td>
+          <td>sneha.patel@schoolmail.com</td>
+          <td>9988771230</td>
+          <td>English</td>
+          <td>TEA3118</td>
+          <td>89 Sunshine Avenue, Bangalore</td>
+          <td><span class="badge success">Active</span></td>
+        </tr>
+        <tr>
+          <td>4</td>
+          <td>Mark Thomas</td>
+          <td>1985-09-09</td>
+          <td>mark.thomas@schoolmail.com</td>
+          <td>9678123450</td>
+          <td>History</td>
+          <td>TEA4220</td>
+          <td>77 Oakwood Lane, Chennai</td>
+          <td><span class="badge info">Probation</span></td>
+        </tr>
+        <tr>
+          <td>5</td>
+          <td>Ayesha Khan</td>
+          <td>1991-12-01</td>
+          <td>ayesha.khan@schoolmail.com</td>
+          <td>9567123456</td>
+          <td>Computer Science</td>
+          <td>TEA5032</td>
+          <td>23 Green Park, Pune</td>
+          <td><span class="badge success">Active</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+</body>
+</html>
